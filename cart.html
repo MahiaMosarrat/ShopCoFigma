@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHOP.CO | Cart </title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="./cartStyle.css">
+</head>
+
+<body>
+    <!-- Top Bar -->
+    <div class="promo-bar">
+        <p>Sign up and get 20% off to your first order. <a href="#newsletter">Sign Up Now</a></p>
+        <i class="fa-solid fa-xmark close-promo" aria-label="Close"></i>
+    </div>
+
+    <!-- mobile-menu section -->
+    <div class="menu-backdrop" id="menuBackdrop"></div>
+    <div class="mobile-nav-overlay" id="mobileNav">
+        <i class="fa-solid fa-xmark close-menu" id="closeMenu"></i>
+        <ul>
+            <li><a href="javascript:void(0)" class="mobile-mega-toggle">
+                Shop <i class="fa-solid fa-chevron-down"></i>
+            </a>
+                <!-- Mega Menu -->
+                       <div class="mega-menu">
+                            <div class="mega-content">
+
+                                <div class="mega-column">
+                                    <h4>Men</h4>
+                                    <ul>
+                                        <li><a href="Category.html">T-Shirts</a></li>
+                                        <li><a href="Category.html">Shirts</a></li>
+                                        <li><a href="Category.html">Jeans</a></li>
+                                    </ul>
+                                </div>
+
+                                <div class="mega-column">
+                                    <h4>Women</h4>
+                                    <ul>
+                                        <li><a href="Category.html">Dresses</a></li>
+                                        <li><a href="Category.html">Tops</a></li>
+                                        <li><a href="Category.html">Skirts</a></li>
+                                    </ul>
+                                </div>
+                                <div class="mega-column">
+                                    <h4>Accessories</h4>
+                                    <ul>
+                                        <li><a href="Category.html">Wallet</a></li>
+                                        <li><a href="Category.html">Scarf</a></li>
+                                        <li><a href="Category.html">Caps</a></li>
+                                        <li><a href="Category.html">Socks</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+            
+            </li>
+            <li><a href="#top-selling">On Sale</a></li>
+            <li><a href="#new-arrivals">New Arrivals</a></li>
+            <li><a href="#brands">Brands</a></li>
+        </ul>
+    </div>
+
+    <!-- header section -->
+    <header class="main-header">
+          <div class="container nav-wrapper">
+            <i class="fa-solid fa-bars mobile-menu-icon"></i>
+            <a href="index.html" class="logo">SHOP.CO</a>
+
+            <nav class="nav-links">
+                <ul>
+                    <li class="has-mega"><a href="#" class="active">Shop <i class="fa-solid fa-chevron-down"></i></a>
+                        <!-- Mega Menu -->
+                        <div class="mega-menu">
+                            <div class="mega-content">
+
+                                <div class="mega-column">
+                                    <h4>Men</h4>
+                                    <ul>
+                                        <li><a href="Category.html">T-Shirts</a></li>
+                                        <li><a href="Category.html">Shirts</a></li>
+                                        <li><a href="Category.html">Jeans</a></li>
+                                    </ul>
+                                </div>
+
+                                <div class="mega-column">
+                                    <h4>Women</h4>
+                                    <ul>
+                                        <li><a href="Category.html">Dresses</a></li>
+                                        <li><a href="Category.html">Tops</a></li>
+                                        <li><a href="Category.html">Skirts</a></li>
+                                    </ul>
+                                </div>
+                                <div class="mega-column">
+                                    <h4>Accessories</h4>
+                                    <ul>
+                                        <li><a href="Category.html">Wallet</a></li>
+                                        <li><a href="Category.html">Scarf</a></li>
+                                        <li><a href="Category.html">Caps</a></li>
+                                        <li><a href="Category.html">Socks</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li><a href="index.html#top-selling">On Sale</a></li>
+                    <li><a href="index.html#new-arrivals">New Arrivals</a></li>
+                    <li><a href="index.html#brands">Brands</a></li>
+                </ul>
+            </nav>
+
+            <div class="search-container">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" placeholder="Search for products...">
+            </div>
+
+             <div class="header-icons">
+                <i class="fa-solid fa-magnifying-glass mobile-search-icon"></i>
+                <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+                <!-- <a href="#"><i class="fa-regular fa-circle-user"></i></a> -->
+                <div class="user-menu-wrapper">
+                    <a href="#" class="user-icon-trigger">
+                        <i class="fa-regular fa-circle-user"></i>
+                    </a>
+
+                    <ul class="user-submenu">
+                        <li><a href="index.html"><i class="fa-solid fa-user"></i> My Profile</a></li>
+                        <li><a href="cart.html"><i class="fa-solid fa-box"></i> Orders</a></li>
+                        <li><a href="index.html"><i class="fa-solid fa-gear"></i> Settings</a></li>
+                        <hr>
+                        <li><a href="index.html" class="logout-link">Logout</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <hr class="container section-divider">
+    </header>
+
+    <!-- Breadcrumb section -->
+    <div class="container nav-menu">
+        <p onclick="goToPage('index.html')" style="cursor: pointer;">Home <span class="nav-arrow"><i
+                    class="fa-solid fa-angle-right"></i></span></p>
+        <p onclick="goToPage('cart.html')" style="color: #000000;cursor: pointer;">Cart</p>
+    </div>
+
+    <!-- cart section -->
+    <div class="container cart">
+        <h2 class="section-title">YOUR CART</h2>
+
+        <div class="cart-layout">
+            <section class="cart-items">
+                <div class="item-card">
+                    <img onclick="window.location.href='ProductDetail.html'" src="./public/T-Shirt4.png" alt="T-shirt">
+                    <div class="item-details">
+                        <h3>Gradient Graphic T-shirt</h3>
+                        <p><span style="color: rgba(0, 0, 0, 1);font-size: 14px;">Size:</span> Large</p>
+                        <p><span style="color: rgba(0, 0, 0, 1);font-size: 14px;"> Color:</span> White</p>
+                        <span class="price">$145</span>
+                    </div>
+                    <div class="item-actions">
+                        <button class="delete-btn"><i class="fa-solid fa-trash-can"></i></button>
+                        <div class="quantity-selector">
+                            <button class="btn-decrement">-</button><span class="quantity-value"
+                                style="font-size: 14px; font-family: 'Satoshi', sans-serif;font-weight: 500;">1</span>
+                            <button class="btn-increment">+</button>
+                        </div>
+                    </div>
+                </div>
+                <hr class="section-divider">
+
+                <div class="item-card">
+                    <img onclick="window.location.href='ProductDetail.html'" src="./public/Shirt3.png" alt="Checked-shirt">
+                    <div class="item-details">
+                        <h3>CHECKERED SHIRT</h3>
+                        <p><span style="color: rgba(0, 0, 0, 1);font-size: 14px;"> Size:</span> Medium</p>
+                        <p><span style="color: rgba(0, 0, 0, 1);font-size: 14px;"> Color:</span> Red</p>
+                        <span class="price">$180</span>
+                    </div>
+                    <div class="item-actions">
+                        <button class="delete-btn"><i class="fa-solid fa-trash-can"></i></button>
+                        <div class="quantity-selector">
+                            <button class="btn-decrement">-</button><span class="quantity-value">1</span><button
+                                class="btn-increment">+</button>
+                        </div>
+                    </div>
+                </div>
+                <hr class="section-divider">
+
+                <div class="item-card">
+                    <img onclick="window.location.href='ProductDetail.html'" src="./public/Pant1.png" alt="Pant">
+                    <div class="item-details">
+                        <h3>SKINNY FIT JEANS</h3>
+                        <p><span style="color: rgba(0, 0, 0, 1);font-size: 14px;"> Size:</span> Large</p>
+                        <p><span style="color: rgba(0, 0, 0, 1);font-size: 14px;"> Color:</span> Blue</p>
+                        <span class="price">$240</span>
+                    </div>
+                    <div class="item-actions">
+                        <button class="delete-btn"><i class="fa-solid fa-trash-can"></i></button>
+                        <div class="quantity-selector">
+                            <button class="btn-decrement">-</button><span class="quantity-value">1</span><button
+                                class="btn-increment">+</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <aside class="order-summary">
+                <h2>Order Summary</h2>
+                <div class="summary-row"><span>Subtotal</span><span class="span-value">$565</span></div>
+                <div class="summary-row discount"><span>Discount (-20%)</span><span>-$113</span></div>
+                <div class="summary-row"><span>Delivery Fee</span><span class="span-value">$15</span></div>
+                <hr style="border: 1px solid rgba(0, 0, 0, 0.1);">
+                <div class="summary-row total"><span>Total</span><span class="span-value">$467</span></div>
+
+                <div class="promo-code">
+                    <div class="promo-container">
+                        <i class="fa-solid fa-tag"></i>
+                        <input type="text" placeholder="Add promo code">
+                    </div>
+                    <button onclick="window.location.href='index.html'" class="applybtn">Apply</button>
+                </div>
+
+                <button onclick="window.location.href='/'" class="checkout-btn">Go to Checkout <i
+                        class="fa-solid fa-arrow-right"></i></button>
+            </aside>
+        </div>
+
+    </div>
+
+    <!-- Newsletter & Footer Section-->
+    <footer class="main-footer">
+        <div class="container">
+
+            <div class="newsletter-card">
+                <h2 class="newsletter-title">STAY UPTO DATE ABOUT OUR LATEST OFFERS</h2>
+                <div class="newsletter-form">
+                    <div class="input-group">
+                        <i class="fa-regular fa-envelope"></i>
+                        <input type="email" placeholder="Enter your email address">
+                    </div>
+                    <button onclick="goToHome('index.html')" class="btn-subscribe">Subscribe to Newsletter</button>
+                </div>
+            </div>
+
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h2 class="footer-logo">SHOP.CO</h2>
+                    <p>We have clothes that suits your style and which you're proud to wear. From women to men.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" style="background: #000000;"><i class="fa-brands fa-facebook-f"
+                                style="color:#FFFFFF;"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                </div>
+
+                <div class="link-column">
+                    <h4>COMPANY</h4>
+                    <ul>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Features</a></li>
+                        <li><a href="#">Works</a></li>
+                        <li><a href="#">Career</a></li>
+                    </ul>
+                </div>
+
+                <div class="link-column">
+                    <h4>HELP</h4>
+                    <ul>
+                        <li><a href="#">Customer Support</a></li>
+                        <li><a href="#">Delivery Details</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="link-column">
+                    <h4>FAQ</h4>
+                    <ul>
+                        <li><a href="#">Account</a></li>
+                        <li><a href="#">Manage Deliveries</a></li>
+                        <li><a href="#">Orders</a></li>
+                        <li><a href="#">Payments</a></li>
+                    </ul>
+                </div>
+
+                <div class="link-column">
+                    <h4>RESOURCES</h4>
+                    <ul>
+                        <li><a href="#">Free eBooks</a></li>
+                        <li><a href="#">Development Tutorial</a></li>
+                        <li><a href="#">How to - Blog</a></li>
+                        <li><a href="#">Youtube Playlist</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr class="footer-line">
+
+            <div class="footer-bottom">
+                <p>Shop.co © 2000-2023, All Rights Reserved</p>
+                <div class="payment-icons">
+                    <img src="./public/Visa.png" alt="Visa">
+                    <img src="./public/Mastercard.png" alt="Mastercard">
+                    <img src="./public/Paypal.png" alt="Paypal">
+                    <img src="./public/Pay.png" alt="Apple Pay">
+                    <img src="./public/G Pay.png" alt="Google Pay">
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script>
+        function goToPage(url) {
+            window.location.href = url;
+        }
+        function goToHome(url) {
+            window.location.href = url;
+        }
+    </script>
+    <script src="cartCounter.js"></script>
+    <script src="offcanvasMenu.js"></script>
+
+</body>
+
+</html>

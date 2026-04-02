@@ -1,0 +1,10 @@
+
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/Category", "destination": "/Category.html" },
+    { "source": "/ProductDetail", "destination": "/ProductDetail.html" },
+    { "source": "/cart", "destination": "/cart.html" }
+  ]
+}
